@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>belajar tailwindcss</title>
+    <link href="output.css" rel="stylesheet">
+    
+
+</head>
+<body class="bg-rose-100 ">
+    <header class=" fixed top-0 left-0 w-full z-10 bg-rose-300 py-5">
+      <div class="text-red-800 flex justify-between items-center max-w-6xl mx-auto px-20 sm:px-10">
+        <div class="uppercase text-lg sm:text-lg whitespace-nowrap">
+          <span class="font-extrabold text-rose-800">My</span>
+          <span class="font-extralight">Portfolio</span> 
+        </div>
+        <nav aria-label="Navigasi utama" class="flex justify-end items-center w-full pr-10 space-x-6 sm:space-x-6 text-sm sm:text-base">
+          <a href="#about" class="underline">Home</a>
+          <a href="#projects" class="underline">Projects</a>
+          <a href="#contact" class="underline">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="bg-rose-200 min-h-[100vh] flex items-center">
+        <div class="mx-auto  flex flex-col items-center  md:flex-row items-center gap-10 w-9/12">
+          <div class="flex w-full items-center justify-between">
+            <div class="w-1/2 space-y-4">
+              <div class="flex items-center">
+                <svg class="stroke-gray-400 stroke-2 h-5 w-5"> 
+                  <line x1="0"  y1="10px" x2="10px" y2="10px"/> 
+                </svg>
+                <h2 class="uppercase text-1xl font-extralight" style="letter-spacing: 0.5em;">
+                  My Name is
+                </h2>
+              </div>
+                <h3 class="font-bold text-4xl text-rose-600">
+                  <span>Devi Puspa</span>
+                  <span class="text-rose-400"> Rosalinda</span>
+                </h3>
+                <p class="font-light text-rose-800">
+                    I mix creativity, curiosity, 
+                    and caffeine to build data-driven 
+                    designs that feel alive. Always 
+                    experimenting, always learning. 
+                    Because innovation never sits still.
+                </p>
+                <div class="flex flex-row space-x-3 mt-5">
+                  <a href="mailto:deprosalinda@gmail.com" target="_blank">
+                    <img src="assets/img/email.png"  alt="email" class="w-6 h-6">
+                  </a>
+                  <a href="https://www.instagram.com/06.vvi?igsh=MWp5cjQydmFpb2s0dQ==" target="_blank">
+                    <img src="assets/img/ig.png" alt="insta" class="w-8 h-6">
+                  </a>
+                  <a href="https://github.com/Deppuspa" target="_blank">
+                    <img src="assets/img/github.png" alt="github" class="w-6 h-6">
+                  </a>
+                </div>
+            </div>
+                <div class="w-1/2 flex justify-center">
+                   <img src="assets/img/pc1.png" alt="Viepict" class="w-[200px] sm:w-[250px] md:w-[400px] lg:w-[500px] h-auto object-contain">  
+                </div>
+           </div>
+        </div>
+      </section>
+      
+      <section id="projects" class=" bg-gradient-to-r from-rose-300 via-rose-300 to-rose-200 py-16 pt-20">
+        <div class="w-10/12 mx-auto">
+          <div class="flex justify-center items-center font-extrabold text-4xl text-rose-800 mx-20 mb-2 mt-8">
+              <h1>Project Saya</h1>
+          </div>
+
+            <div class="grid md:grid-cols-3 gap-10 pt-10">
+              <article class="bg-white rounded-xl shadow-lg justify-between p-6 text-gray-800 w-80 h-[420px]">
+                  <img src="assets/img/project1.jpg" 
+                   alt="business matching Platform"
+                   class="w-full h-40 object-cover rounded-lg mb-4 mx-auto"/>
+                 
+                  <div class="p-3">
+                    <span class="text-purple-600 font-semibold text-xs uppercase mb-1">web Platform</span>
+                    <h3 class="font-semibold text-lg mb-2 text-rose-800">Business Matching Platform</h3>
+                    <p class="text-sm mb-4 text-rose-700">Platform yang mempertemukan UMKM dan investor untuk kolaborasi serta pendanaan bisnis secara mudah dan efisien.</p>
+                    <a href="#" class="text-purple-600 font-semibold hover:underline"> Lihat </a>
+                  </div>
+              </article>
+            
+
+              <article class="bg-white rounded-xl shadow-lg p-5 text-gray-800 w-80 h-[420px]">
+                <img src="assets/img/project2.jpg" alt="E-commerce" 
+                class="w-full h-40 object-cover rounded-lg mb-4 mx-auto"/>
+                <div class="p-3">
+                  <span class="text-purple-600 font-semibold text-xs uppercase mb-1"> E-commerce</span>
+                  <h3 class="font-semibold text-lg mb-2 text-rose-800">E-commerce Barang Bekas kos </h3>
+                  <p class="text-sm mb-10 text-rose-700">Platform jual beli barang bekas kos dengan tampilan yang sederhana, cepat, dan mudah digunakan oleh mahasiswa.</p>
+                  <a href="#" class="text-purple-600 font-semibold hover:underline"> Lihat </a>
+                </div>
+              </article>
+
+              <article class="bg-white rounded-xl shadow-lg p-6 text-gray-800  w-80 h-[420px] flex flex-col justify-between">
+                <img src="assets/img/project3.jpg" alt="Creative Portfolio" 
+                class="w-full h-40 object-cover rounded-lg mb-4 mx-auto"/>
+                <div class="p-0">
+                  <span class="text-purple-600 font-semibold text-xs uppercase mb-1">Portofolio</span>
+                  <h3 class="font-semibold text-lg mb-2 text-rose-800">Digital Profile Website</h3>
+                  <p class="text-sm mb-10 text-rose-700">Website pribadi untuk menampilkan identitas,
+                     minat, dan karya sebagai sarana ekspresi diri dan latihan web.</p>
+                  <a href="#" class="text-purple-600 font-semibold hover:underline"> Lihat </a>
+                </div>
+              </article>
+            </div>
+        </div>
+      </section>
+
+      <section id="contact" class="py-16 px-6 bg-rose-200">
+        <div class="max-w-5xl mx-auto">
+          <h2 class="text-2xl text-center mb-12 font-extrabold text-4xl text-rose-800 mx-20 mt-7">Hubungi Saya</h2>
+          <div class="grid md:grid-cols-3 gap-10 text-center">
+            <div class="flex flex-col items-center">
+              <div class="bg-rose-300 text-rose-800 p-4 rounded-full mb-3">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                  fill="none" viewBox="0 0 24 24" 
+                    stroke-width="1.5" stroke="currentColor" class="size-6">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-semibold mb-1 text-rose-900">Email</h3>
+              <p class="text-rose-700">
+                <a href="mailto:deprosalinda56@gmail.com"> deprosalinda56@gmail.com </a>
+              </p>
+            </div>
+
+            <div class="flex flex-col items-center">
+              <div class="bg-rose-300 text-rose-800 p-4 rounded-full mb-3">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                  fill="none" viewBox="0 0 24 24" 
+                    stroke="currentColor" class="size-6">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.517 4.55a1 1 0 01-.272 1.027l-2.012 2.012a11.042 11.042 0 005.516 5.516l2.012-2.012a1 1 0 011.027-.272l4.55 1.517a1 1 0 01.684.948V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-semibold mb-1 text-rose-900">Whatsapp</h3>
+              <p class="text-rose-700">
+                <a href="https://wa.me/628987654321">+62 898 7654 321</a>
+              </p>
+            </div>
+
+            
+            <div class="flex flex-col items-center">
+              <div class="bg-rose-300 text-rose-800 p-4 rounded-full mb-3">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                  fill="none" viewBox="0 0 24 24" 
+                    stroke="currentColor" class="size-6">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c1.104 0 2-.896 2-2s-.896-2-2-2-2 .896-2 2 .896 2 2 2z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 22s8-7.582 8-12A8 8 0 104 10c0 4.418 8 12 8 12z" />
+                </svg>
+              </div>
+              <h3 class="font-semibold mb-1 text-rose-900">Lokasi</h3>
+              <p class="text-rose-700">Yogyakarta, Indonesia
+              </p>
+            </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-rose-300 text-rose-800 text-center py-6">
+      <p>&copy; 2025 Devi Puspa Rosalinda. Semua hak dilindungi.</p>
+    </footer>
+
+    
+</body>
+</html>
